@@ -1,0 +1,2 @@
+uqm_CFILES="boqui.c"
+uqm_HFILES="icode.h boqui.h resinst.h"

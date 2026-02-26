@@ -1,0 +1,2 @@
+uqm_CFILES="faz.c"
+uqm_HFILES="icode.h faz.h resinst.h"

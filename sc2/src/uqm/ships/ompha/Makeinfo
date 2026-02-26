@@ -1,0 +1,2 @@
+uqm_CFILES="ompha.c"
+uqm_HFILES="icode.h resinst.h ompha.h"

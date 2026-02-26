@@ -1,0 +1,2 @@
+uqm_CFILES="ifl.c"
+uqm_HFILES="icode.h resinst.h ifl.h"

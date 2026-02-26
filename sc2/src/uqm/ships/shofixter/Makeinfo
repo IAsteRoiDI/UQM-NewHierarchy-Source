@@ -1,0 +1,2 @@
+uqm_CFILES="shofixter.c"
+uqm_HFILES="icode.h resinst.h shofixter.h"

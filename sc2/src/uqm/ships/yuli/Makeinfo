@@ -1,0 +1,2 @@
+uqm_CFILES="yuli.c"
+uqm_HFILES="yuli.h icode.h resinst.h"

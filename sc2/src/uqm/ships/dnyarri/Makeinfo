@@ -1,0 +1,2 @@
+uqm_CFILES="dnyarri.c"
+uqm_HFILES="dnyarri.h icode.h resinst.h"

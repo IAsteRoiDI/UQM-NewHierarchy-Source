@@ -1,0 +1,5 @@
+uqm_SUBDIRS="androsyn arilou blackspa blackurq boqui chenjesu chmmr dnyarri druuge gleeg human ifl ilwrath infrolens
+		lastbat melnorme mmrnmhrm mycon ompha orz pkunk probe faz shofixter shofixti sis_ship
+		slylandr spathi supox syreen targh thradd umgah urquan utwig vux yehat yuli
+		zoqfot"
+uqm_HFILES="ship.h"

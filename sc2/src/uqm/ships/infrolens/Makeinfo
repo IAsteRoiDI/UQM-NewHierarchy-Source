@@ -1,0 +1,2 @@
+uqm_CFILES="infrolens.c"
+uqm_HFILES="infrolens.h icode.h resinst.h"
